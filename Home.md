@@ -1,6 +1,6 @@
 Welcome to the tag wiki!
 
-# Commands
+## Commands
 ### Initialize
 ```
 tag init <PATH>
