@@ -9,7 +9,7 @@ Initialize the root folder for tag tracking. Similar to `git init`, the provided
 
 ### Add Tag
 ```
-tag add <FILE NAME> <TAG NAME>
+tag file <FILE NAME> <TAG NAME>
 ```
 Add a given tag from a file. FILE NAME must be a path to a file that actually exists. The following example will add the tag "Tag" to the file "A.txt".
 ```
